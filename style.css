@@ -265,3 +265,5 @@ body::before{background:radial-gradient(700px 500px at 85% -10%,rgba(179,169,240
 .next{border-radius:32px}
 .gal img{border-radius:28px}
 .w .arrow{border-color:rgba(255,255,255,.1)}
+.gal video{height:600px;width:auto;border-radius:28px;border:1px solid var(--line);flex:none;scroll-snap-align:start;background:var(--card)}
+@media (max-width:600px){.gal video{height:460px}}
