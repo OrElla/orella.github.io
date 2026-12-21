@@ -232,3 +232,18 @@ footer{display:flex;justify-content:space-between;gap:20px;padding:30px 0 40px;b
 @media(max-width:600px){.bento.two{grid-template-columns:1fr}}
 .brand .mark{width:34px;height:34px;color:var(--lime);flex:none;transition:transform .3s}
 .brand:hover .mark{transform:rotate(-6deg)}
+
+/* softer look (2026-12-21): lighter headings, pastel accents; bright lime kept only for the logo and status dot */
+:root{--spark:#c6ff3d;--lime:#d4eca0;--violet:#b3a9f0}
+.brand .mark,.status b{color:var(--spark)}
+.status b{background:var(--spark)}
+.hero h1,.p-hero h1,.head h2,.contact h2,.cs h2,.next h3{font-weight:400;letter-spacing:-.03em}
+.w .txt h3,.step h3,.roles h3,.cards h3,.stats div,.metrics b,.step .big,.ph,.brand{font-weight:500}
+.hero h1 em{background:linear-gradient(100deg,var(--lime),#a9dcc4 45%,var(--violet));-webkit-background-clip:text;background-clip:text}
+.metrics b{background:linear-gradient(100deg,var(--lime),#a9dcc4);-webkit-background-clip:text;background-clip:text}
+.ctatile{background:linear-gradient(150deg,var(--lime),#a9dcc4)}
+.pill{background:rgba(212,236,160,.1)}
+.pill.v{background:rgba(179,169,240,.12);color:#c4bcf3}
+.contact::before{background:radial-gradient(circle,rgba(212,236,160,.14),transparent 65%)}
+body::before{background:radial-gradient(700px 500px at 85% -10%,rgba(179,169,240,.12),transparent 60%),radial-gradient(600px 400px at -10% 30%,rgba(212,236,160,.05),transparent 60%)}
+.btn.primary:hover{box-shadow:0 12px 30px -12px rgba(212,236,160,.4)}
