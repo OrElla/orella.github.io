@@ -230,3 +230,5 @@ footer{display:flex;justify-content:space-between;gap:20px;padding:30px 0 40px;b
 .bento.two .w{aspect-ratio:16/10}
 .head .sub{color:var(--mute);max-width:560px;font-size:17px;margin-top:14px}
 @media(max-width:600px){.bento.two{grid-template-columns:1fr}}
+.brand .mark{width:34px;height:34px;color:var(--lime);flex:none;transition:transform .3s}
+.brand:hover .mark{transform:rotate(-6deg)}
