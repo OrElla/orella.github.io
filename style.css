@@ -269,3 +269,34 @@ body::before{background:radial-gradient(700px 500px at 85% -10%,rgba(179,169,240
 @media (max-width:600px){.gal video{height:460px}}
 .gal.land video{height:400px}
 @media (max-width:600px){.gal.land video{height:220px}}
+/* AI: home tile, AI page, case-study box, tile badge */
+.aibadge{position:absolute;top:18px;left:18px;z-index:2;font-family:var(--mono);font-size:11px;letter-spacing:.08em;padding:5px 10px;border-radius:999px;background:var(--violet);color:#0b0b10;font-weight:500;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.aitile{display:grid;grid-template-columns:1.6fr 1fr;gap:24px;align-items:center;border:1px solid var(--line);border-radius:var(--r);padding:32px;background:linear-gradient(140deg,rgba(179,169,240,.10),rgba(212,236,160,.05) 60%,transparent),var(--card);transition:.3s}
+.aitile:hover{border-color:rgba(179,169,240,.35)}
+.aitile .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.aitile b{display:block;font-family:var(--display);font-size:52px;font-weight:400;letter-spacing:-.04em;line-height:1;color:var(--violet)}
+.aitile .nums span{display:block;margin-top:10px;color:var(--mute);font-size:14px}
+.aitile .go h3{font-family:var(--display);font-size:24px;font-weight:500;letter-spacing:-.03em;margin-bottom:18px}
+.aicards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:40px}
+.aicard{display:flex;flex-direction:column;gap:12px;border:1px solid var(--line);border-radius:var(--r);padding:28px;background:var(--card);transition:.3s}
+.aicard .pill{align-self:flex-start}
+.aicard h3{font-family:var(--display);font-size:22px;font-weight:500;letter-spacing:-.03em}
+.aicard p{color:var(--mute);font-size:15px;flex:1}
+.aicard .more,.aibox .more{font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--violet)}
+.aicard:hover{border-color:rgba(179,169,240,.35);transform:translateY(-2px)}
+.aibox{border:1px solid rgba(179,169,240,.22);border-radius:var(--r);padding:36px;background:linear-gradient(150deg,rgba(179,169,240,.08),transparent 55%),var(--card)}
+.aibox>.mono{display:block;margin-bottom:14px;color:var(--violet)}
+.aibox h2{font-size:clamp(24px,2.8vw,36px)!important;max-width:860px}
+.aibox .points li::before{color:var(--violet)}
+.aibox .more{display:inline-block;margin-top:24px}
+.loop{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:40px}
+.loop div{border-top:1px solid rgba(179,169,240,.35);padding-top:20px}
+.loop .n{font-family:var(--mono);font-size:13px;color:var(--violet)}
+.loop h3{font-family:var(--display);font-size:20px;font-weight:500;letter-spacing:-.02em;margin:10px 0 8px}
+.loop p{color:var(--mute);font-size:14.5px}
+@media(max-width:900px){.aitile{grid-template-columns:1fr}.loop{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.aitile .nums{grid-template-columns:1fr}.loop{grid-template-columns:1fr}.aibox{padding:24px}}
+.aicards{grid-template-columns:repeat(3,1fr)}.aicards.four{grid-template-columns:repeat(4,1fr)}
+@media(max-width:1100px){.aicards.four{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){.aicards{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.aicards,.aicards.four{grid-template-columns:1fr}}
